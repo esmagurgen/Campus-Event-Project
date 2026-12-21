@@ -23,9 +23,11 @@ class MyApp extends StatelessWidget {
       home: Scaffold(
         appBar: AppBar(title: const Text('Campus Events')),
         body: ListView.builder(
-          itemCount: 5,
+          itemCount: events.length,
           itemBuilder: (context, index) {
-            return Card(child: Column(children: [Text("Event $index")]));
+            return Card(child: Column
+            (children:
+            [Text(events[index])]));
           },
         ),
       ),

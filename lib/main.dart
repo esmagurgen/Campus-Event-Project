@@ -18,13 +18,27 @@ class MyApp extends StatelessWidget {
 
         ),
       body: Card(
-        child:Column(
-        children: [
-          Text("Flutter workshop"),
-          Text("25 december 2026"),
-          Text("Computer Engineering Building"),
-        ],
-      ),)
+        child:Padding(
+        padding: const EdgeInsets.all(16.0),
+          child: Column(
+          children: [
+            Text("Flutter workshop",
+            style: TextStyle(
+              fontSize: 20,
+              fontWeight: FontWeight.bold,
+              color: Colors.blue,
+            ),
+            ),
+            SizedBox(height: 8),
+            Text("25 december 2026",
+            style: TextStyle(
+              fontSize: 16,
+            ),),
+            SizedBox(height:8),
+            Text("Computer Engineering Building"),
+          ],
+                ),
+        ),)
       ),
     );
   }

@@ -32,7 +32,13 @@ class MyApp extends StatelessWidget {
             return Card(child: Column
             (children:
             [
-              Text(events[index].title),
+              Text(events[index].title,style: TextStyle(
+                fontSize: 20,
+                fontWeight: FontWeight.bold,
+                color:Colors.red,
+              ),
+              ),
+              const SizedBox(height: 8,),
               Text(events[index].date),
               Text(events[index].location),
             ]

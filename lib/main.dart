@@ -4,12 +4,16 @@ void main() {
   runApp(MyApp());
 }
 
- final List<String> events = [
-      'Flutter workshop',
-      'Technology Conference',
-      'Career Days',
-      'AI Summit',
-      'Software Development Day'
+ final List<Event> events = [
+    Event(
+      title:"Flutter workshop",
+       date: "25 December 2026",
+      location: "Engineering building"),
+    Event(title:"Technology Conference", date:"28 December 2026",
+    location: "Main Hall"),
+    Event(title: "Career Days",
+     date:"30 December 2026",
+     location:"Conference Hall")
     ];
 
 class MyApp extends StatelessWidget {
@@ -27,7 +31,12 @@ class MyApp extends StatelessWidget {
           itemBuilder: (context, index) {
             return Card(child: Column
             (children:
-            [Text(events[index])]));
+            [
+              Text(events[index].title),
+              Text(events[index].date),
+              Text(events[index].location),
+            ]
+            ));
           },
         ),
       ),

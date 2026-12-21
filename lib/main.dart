@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'event.dart';
+import "event_details.dart";
 
 void main() {
   runApp(MyApp());
@@ -39,7 +40,11 @@ class MyApp extends StatelessWidget {
           itemBuilder: (context, index) {
             return GestureDetector(
               onTap: () {
-                print("etkinliğe tıklandı");
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                  builder:(context)=>EventDetailPage(event: events[index]))
+                );
               },
               child: Card(
                 child: Column(

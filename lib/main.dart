@@ -13,32 +13,13 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: "Campus Events",
       home: Scaffold(
-        appBar: AppBar(
-          title: const Text('Campus Events'),
-
+        appBar: AppBar(title: const Text('Campus Events')),
+        body: ListView.builder(
+          itemCount: 5,
+          itemBuilder: (context, index) {
+            return Text("Event $index");
+          },
         ),
-      body: Card(
-        child:Padding(
-        padding: const EdgeInsets.all(16.0),
-          child: Column(
-          children: [
-            Text("Flutter workshop",
-            style: TextStyle(
-              fontSize: 20,
-              fontWeight: FontWeight.bold,
-              color: Colors.blue,
-            ),
-            ),
-            SizedBox(height: 8),
-            Text("25 december 2026",
-            style: TextStyle(
-              fontSize: 16,
-            ),),
-            SizedBox(height:8),
-            Text("Computer Engineering Building"),
-          ],
-                ),
-        ),)
       ),
     );
   }

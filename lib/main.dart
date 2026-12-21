@@ -26,7 +26,7 @@ final List<Event> events = [
 ];
 
 class MyApp extends StatelessWidget {
-  const new({super.key});
+  const MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -49,14 +49,16 @@ class MyApp extends StatelessWidget {
               child: Card(
                 child: Column(
                   children: [
-                    Text(
-                      events[index].title,
-                      style: TextStyle(
-                        fontSize: 20,
-                        fontWeight: FontWeight.bold,
-                        color: Colors.red,
-                      ),
-                    ),
+                   Hero(
+                tag: events[index].title,
+                child: Text(
+                 events[index].title,
+                style: const TextStyle(
+                fontSize: 15,
+                fontWeight: FontWeight.bold,
+                 ),
+              ),
+            ),
                     const SizedBox(height: 8),
                     Text(events[index].date),
                     Text(events[index].location),

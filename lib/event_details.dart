@@ -17,13 +17,14 @@ class EventDetailPage extends StatelessWidget {
       ),
       body: Column(
         children: [
-        Text(
-  event.title,
-  style: const TextStyle(
-    fontSize: 28,
-    fontWeight: FontWeight.bold,
-  ),
-),
+          Hero(
+            tag: event.title,
+            child: Text(event.title,
+            style: const TextStyle(
+              fontSize: 28,
+              fontWeight: FontWeight.bold
+            ),),
+          ),
           Row(
             children: [
               const Icon(Icons.location_on),

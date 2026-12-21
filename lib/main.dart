@@ -17,9 +17,13 @@ class MyApp extends StatelessWidget {
           title: const Text('Campus Events'),
 
         ),
-        body: const Center(
-          child: Text("Welcome to Campus Events"),
-        ),
+      body: Column(
+        children: [
+          Text("Flutter workshop"),
+          Text("25 december 2026"),
+          Text("Computer Engineering Building"),
+        ],
+      ),
       ),
     );
   }

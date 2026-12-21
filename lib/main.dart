@@ -1,20 +1,28 @@
 import 'package:flutter/material.dart';
+
 import 'event.dart';
+
 void main() {
   runApp(MyApp());
 }
 
- final List<Event> events = [
-    Event(
-      title:"Flutter workshop",
-       date: "25 December 2026",
-      location: "Engineering building"),
-    Event(title:"Technology Conference", date:"28 December 2026",
-    location: "Main Hall"),
-    Event(title: "Career Days",
-     date:"30 December 2026",
-     location:"Conference Hall")
-    ];
+final List<Event> events = [
+  Event(
+    title: "Flutter workshop",
+    date: "25 December 2026",
+    location: "Engineering building",
+  ),
+  Event(
+    title: "Technology Conference",
+    date: "28 December 2026",
+    location: "Main Hall",
+  ),
+  Event(
+    title: "Career Days",
+    date: "30 December 2026",
+    location: "Conference Hall",
+  ),
+];
 
 class MyApp extends StatelessWidget {
   const new({super.key});
@@ -29,20 +37,28 @@ class MyApp extends StatelessWidget {
         body: ListView.builder(
           itemCount: events.length,
           itemBuilder: (context, index) {
-            return Card(child: Column
-            (children:
-            [
-              Text(events[index].title,style: TextStyle(
-                fontSize: 20,
-                fontWeight: FontWeight.bold,
-                color:Colors.red,
+            return GestureDetector(
+              onTap: () {
+                print("etkinliğe tıklandı");
+              },
+              child: Card(
+                child: Column(
+                  children: [
+                    Text(
+                      events[index].title,
+                      style: TextStyle(
+                        fontSize: 20,
+                        fontWeight: FontWeight.bold,
+                        color: Colors.red,
+                      ),
+                    ),
+                    const SizedBox(height: 8),
+                    Text(events[index].date),
+                    Text(events[index].location),
+                  ],
+                ),
               ),
-              ),
-              const SizedBox(height: 8,),
-              Text(events[index].date),
-              Text(events[index].location),
-            ]
-            ));
+            );
           },
         ),
       ),

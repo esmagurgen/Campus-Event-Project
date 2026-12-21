@@ -17,13 +17,14 @@ class MyApp extends StatelessWidget {
           title: const Text('Campus Events'),
 
         ),
-      body: Column(
+      body: Card(
+        child:Column(
         children: [
           Text("Flutter workshop"),
           Text("25 december 2026"),
           Text("Computer Engineering Building"),
         ],
-      ),
+      ),)
       ),
     );
   }

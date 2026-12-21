@@ -17,9 +17,27 @@ class EventDetailPage extends StatelessWidget {
       ),
       body: Column(
         children: [
-          Text(event.title),
-          Text(event.date),
-          Text(event.location),
+        Text(
+  event.title,
+  style: const TextStyle(
+    fontSize: 28,
+    fontWeight: FontWeight.bold,
+  ),
+),
+          Row(
+            children: [
+              const Icon(Icons.location_on),
+              const SizedBox(height: 8,),
+              Text(event.location)
+            ],
+          ),
+          Row(
+     children: [
+      const Icon(Icons.calendar_today),
+      const SizedBox(width: 8),
+      Text(event.date),
+      ],
+    ),
         ],
       ),
     );

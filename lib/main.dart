@@ -4,6 +4,14 @@ void main() {
   runApp(MyApp());
 }
 
+ final List<String> events = [
+      'Flutter workshop',
+      'Technology Conference',
+      'Career Days',
+      'AI Summit',
+      'Software Development Day'
+    ];
+
 class MyApp extends StatelessWidget {
   const new({super.key});
 
@@ -17,7 +25,7 @@ class MyApp extends StatelessWidget {
         body: ListView.builder(
           itemCount: 5,
           itemBuilder: (context, index) {
-            return Text("Event $index");
+            return Card(child: Column(children: [Text("Event $index")]));
           },
         ),
       ),
